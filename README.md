@@ -21,7 +21,7 @@ The command prompts for the template parameters.
 | Template parameters | Default value    | Description                                                          |
 | ------------------- | ---------------- | -------------------------------------------------------------------- |
 | module_name         | test_module      | The name of the new Inmanta module.                                  |
-| module_description  |                  | Required. The one-line description in the module overview.           |
+| module_description  |                  | The one-line description in the module overview. Set it.             |
 | docs_category       | adapter          | The docs section of the module: adapter, base, utility or product.   |
 | author              | Inmanta          | The author of the module.                                            |
 | author_email        | code@inmanta.com | The e-mail address of the author.                                    |

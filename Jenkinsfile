@@ -14,6 +14,10 @@ pipeline {
                 dir('inmanta-module-template') {
                     checkout scm
                 }
+                dir('module-without-description') {
+                    // inmanta module create passes only the module name
+                    sh 'uv tool run cookiecutter --no-input ../inmanta-module-template/'
+                }
                 dir('module') {
                     sh '''
                         uv tool run cookiecutter --no-input ../inmanta-module-template/ module_description="A module to test the template"
