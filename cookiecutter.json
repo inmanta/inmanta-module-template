@@ -1,6 +1,7 @@
 {
     "module_name": "test_module",
     "module_description": "",
+    "docs_category": ["adapter", "base", "utility", "product"],
     "author": "Inmanta",
     "author_email": "code@inmanta.com",
     "license": "ASL 2.0",

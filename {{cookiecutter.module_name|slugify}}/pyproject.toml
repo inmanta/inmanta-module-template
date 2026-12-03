@@ -1,3 +1,7 @@
 [build-system]
 requires = ["setuptools >= 77.0.3"]
 build-backend = "setuptools.build_meta"
+
+[tool.inmanta-sphinx.docs]
+# where the docs of this module go in the product documentation: adapter, base, utility or product
+category = "{{cookiecutter.docs_category}}"

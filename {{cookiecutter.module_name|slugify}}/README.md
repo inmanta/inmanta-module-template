@@ -1,17 +1,37 @@
-# {{cookiecutter.inmanta_module_name}} Module
+# {{cookiecutter.inmanta_module_name}} module
 
-## Running tests
+{{cookiecutter.module_description}}
 
-1. Set up a new virtual environment, then install the module in it. The first line assumes you have ``virtualenvwrapper``
-installed. If you don't, you can replace it with `python3 -m venv .env && source .env/bin/activate`.
+<!--
+This README is the page of the module in the product documentation, for the people who use the module. Fill in each
+section, or remove it when it doesn't apply. Put more user pages in docs/ and link them from here. Developer
+documentation (tests, lab setup, design notes) goes in dev-docs/, which is not published.
+-->
 
-```bash
-mkvirtualenv inmanta-test -p python3 -a .
-pip install -e . -c requirements.txt -r requirements.dev.txt
+<!-- What the module manages, and the API or protocol it uses to reach it. -->
+
+## Supported versions
+
+<!-- The devices, platforms or software versions the module is tested against. -->
+
+## Setup
+
+<!--
+What the orchestrator needs to reach the target: network access, the credentials and how to pass them (environment
+variables or secrets, never literal values), and the permissions they need.
+-->
+
+## Example
+
+<!-- A minimal model that compiles. Use documentation addresses (192.0.2.0/24, example.com), no lab or customer data. -->
+
+```inmanta
+import {{cookiecutter.inmanta_module_name}}
+
+std::print({{cookiecutter.inmanta_module_name}}::hello("world"))
 ```
 
-2. Run tests
-
-```bash
-pytest tests
+```{toctree}
+:maxdepth: 1
+autodoc.rst
 ```
