@@ -16,7 +16,7 @@ pipeline {
                 }
                 dir('module') {
                     sh '''
-                        uv tool run cookiecutter --no-input ../inmanta-module-template/
+                        uv tool run cookiecutter --no-input ../inmanta-module-template/ module_description="A module to test the template"
                     '''
                 }
                 dir('module/test-module') {
@@ -25,7 +25,7 @@ pipeline {
                         uv venv --python "$python_version"
                         uv pip install pip
                         source .venv/bin/activate
-                        # follow README instructions exactly, except for Python version
+                        # follow the dev-docs/README.md instructions exactly, except for Python version
                         pip install -e . -c requirements.txt -r requirements.dev.txt
                     '''
                 }

@@ -17,5 +17,6 @@ Strike through any lines that are not applicable (`~~line~~`) then check the box
 - [ ] Sufficient test cases (reproduces the bug/tests the requested feature)
 - [ ] Correct, in line with design
 - [ ] Type annotations
+- [ ] User documentation is in README.md and docs/, developer documentation in dev-docs/
 - [ ] Issue is in the review column
 - [ ] MR is assigned to first reviewer
