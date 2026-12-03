@@ -13,6 +13,11 @@
 
 import sys
 
-# the product documentation lists every module with its description
+# The product documentation lists every module with its description. Only warn when it is missing: inmanta module create
+# generates a module from the name alone.
 if not {{ cookiecutter.module_description | tojson }}.strip():
-    sys.exit("ERROR: module_description is required, e.g. 'Support for Example routers through their REST API'")
+    print(
+        "WARNING: no module_description given, e.g. 'Support for Example routers through their REST API'."
+        " Set the description in setup.cfg and in README.md.",
+        file=sys.stderr,
+    )
